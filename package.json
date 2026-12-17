@@ -1,0 +1,40 @@
+{
+  "name": "multi-agent-workflow-runtime",
+  "version": "1.0.0",
+  "description": "Durable DAG-based multi-agent orchestration runtime featuring SQLite WAL step checkpointing, crash recovery, hard token/USD budget guardrails, 3-state circuit breakers, DLQ routing, W3C tracing, and Prometheus metrics.",
+  "type": "module",
+  "main": "dist/demo.js",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx src/demo.ts",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "bench": "tsx benchmarks/runtime-bench.ts"
+  },
+  "keywords": [
+    "ai-agents",
+    "multi-agent",
+    "durable-execution",
+    "dag",
+    "orchestration",
+    "opentelemetry",
+    "circuit-breaker",
+    "typescript"
+  ],
+  "author": "Ala Bahri",
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@vitest/coverage-v8": "^3.1.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

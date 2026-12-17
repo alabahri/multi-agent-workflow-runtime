@@ -1,0 +1,11 @@
+services:
+  agent-runtime:
+    build: .
+    container_name: multi-agent-workflow-runtime
+    environment:
+      DB_PATH: /app/data/agent-runtime.db
+    volumes:
+      - agent_runtime_data:/app/data
+
+volumes:
+  agent_runtime_data:

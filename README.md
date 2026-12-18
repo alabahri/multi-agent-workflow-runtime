@@ -26,8 +26,6 @@ Captured directly from [`benchmarks/runtime-bench.ts`](benchmarks/runtime-bench.
 
 ## Architecture & Crash-Safe Resume Flow
 
-![Architecture](docs/architecture.png)
-
 ```mermaid
 flowchart LR
   IN[WorkflowDefinition DAG] --> VAL[Kahn Topological Sort + Cycle Check]
